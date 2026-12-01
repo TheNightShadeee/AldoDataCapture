@@ -1,0 +1,1191 @@
+{
+    "data": {
+        "average": 6037,
+        "bid": [
+            {
+                "price": "6025",
+                "que_num": "116",
+                "volume": "2642400",
+                "change_percentage": ""
+            },
+            {
+                "price": "6000",
+                "que_num": "830",
+                "volume": "4736100",
+                "change_percentage": ""
+            },
+            {
+                "price": "5975",
+                "que_num": "554",
+                "volume": "7124000",
+                "change_percentage": ""
+            },
+            {
+                "price": "5950",
+                "que_num": "1076",
+                "volume": "5702700",
+                "change_percentage": ""
+            },
+            {
+                "price": "5925",
+                "que_num": "342",
+                "volume": "2848300",
+                "change_percentage": ""
+            },
+            {
+                "price": "5900",
+                "que_num": "704",
+                "volume": "3516100",
+                "change_percentage": ""
+            },
+            {
+                "price": "5875",
+                "que_num": "233",
+                "volume": "793300",
+                "change_percentage": ""
+            },
+            {
+                "price": "5850",
+                "que_num": "343",
+                "volume": "1115000",
+                "change_percentage": ""
+            },
+            {
+                "price": "5825",
+                "que_num": "137",
+                "volume": "1106900",
+                "change_percentage": ""
+            },
+            {
+                "price": "5800",
+                "que_num": "440",
+                "volume": "1934900",
+                "change_percentage": ""
+            },
+            {
+                "price": "5775",
+                "que_num": "107",
+                "volume": "305000",
+                "change_percentage": ""
+            },
+            {
+                "price": "5750",
+                "que_num": "195",
+                "volume": "628100",
+                "change_percentage": ""
+            },
+            {
+                "price": "5725",
+                "que_num": "69",
+                "volume": "227700",
+                "change_percentage": ""
+            },
+            {
+                "price": "5700",
+                "que_num": "204",
+                "volume": "1485600",
+                "change_percentage": ""
+            },
+            {
+                "price": "5675",
+                "que_num": "62",
+                "volume": "98400",
+                "change_percentage": ""
+            },
+            {
+                "price": "5650",
+                "que_num": "93",
+                "volume": "393600",
+                "change_percentage": ""
+            },
+            {
+                "price": "5625",
+                "que_num": "43",
+                "volume": "71200",
+                "change_percentage": ""
+            },
+            {
+                "price": "5600",
+                "que_num": "199",
+                "volume": "905700",
+                "change_percentage": ""
+            },
+            {
+                "price": "5575",
+                "que_num": "37",
+                "volume": "71000",
+                "change_percentage": ""
+            },
+            {
+                "price": "5550",
+                "que_num": "195",
+                "volume": "1051300",
+                "change_percentage": ""
+            }
+        ],
+        "change": 125,
+        "close": 6075,
+        "country": "ID",
+        "domestic": "39.79",
+        "down": "110",
+        "exchange": "IDX",
+        "fbuy": 730537955000,
+        "fnet": 420485190000,
+        "foreign": "60.21",
+        "frequency": 33979,
+        "fsell": 310052765000,
+        "high": 6075,
+        "id": "BBCA-0",
+        "lastprice": 6075,
+        "low": 5950,
+        "offer": [
+            {
+                "price": "6050",
+                "que_num": "1088",
+                "volume": "10183300",
+                "change_percentage": ""
+            },
+            {
+                "price": "6075",
+                "que_num": "959",
+                "volume": "4127500",
+                "change_percentage": ""
+            },
+            {
+                "price": "6100",
+                "que_num": "1693",
+                "volume": "12006900",
+                "change_percentage": ""
+            },
+            {
+                "price": "6125",
+                "que_num": "723",
+                "volume": "5431500",
+                "change_percentage": ""
+            },
+            {
+                "price": "6150",
+                "que_num": "1138",
+                "volume": "8651700",
+                "change_percentage": ""
+            },
+            {
+                "price": "6175",
+                "que_num": "457",
+                "volume": "3651600",
+                "change_percentage": ""
+            },
+            {
+                "price": "6200",
+                "que_num": "1169",
+                "volume": "8729900",
+                "change_percentage": ""
+            },
+            {
+                "price": "6225",
+                "que_num": "258",
+                "volume": "2948300",
+                "change_percentage": ""
+            },
+            {
+                "price": "6250",
+                "que_num": "508",
+                "volume": "6819800",
+                "change_percentage": ""
+            },
+            {
+                "price": "6275",
+                "que_num": "206",
+                "volume": "1234200",
+                "change_percentage": ""
+            },
+            {
+                "price": "6300",
+                "que_num": "390",
+                "volume": "2387400",
+                "change_percentage": ""
+            },
+            {
+                "price": "6325",
+                "que_num": "100",
+                "volume": "2685700",
+                "change_percentage": ""
+            },
+            {
+                "price": "6350",
+                "que_num": "189",
+                "volume": "1777300",
+                "change_percentage": ""
+            },
+            {
+                "price": "6375",
+                "que_num": "94",
+                "volume": "1176800",
+                "change_percentage": ""
+            },
+            {
+                "price": "6400",
+                "que_num": "211",
+                "volume": "1373700",
+                "change_percentage": ""
+            },
+            {
+                "price": "6425",
+                "que_num": "69",
+                "volume": "687200",
+                "change_percentage": ""
+            },
+            {
+                "price": "6450",
+                "que_num": "119",
+                "volume": "548800",
+                "change_percentage": ""
+            },
+            {
+                "price": "6475",
+                "que_num": "81",
+                "volume": "195500",
+                "change_percentage": ""
+            },
+            {
+                "price": "6500",
+                "que_num": "490",
+                "volume": "4556700",
+                "change_percentage": ""
+            },
+            {
+                "price": "6525",
+                "que_num": "54",
+                "volume": "210900",
+                "change_percentage": ""
+            },
+            {
+                "price": "6550",
+                "que_num": "84",
+                "volume": "217400",
+                "change_percentage": ""
+            },
+            {
+                "price": "6575",
+                "que_num": "66",
+                "volume": "224300",
+                "change_percentage": ""
+            },
+            {
+                "price": "6600",
+                "que_num": "196",
+                "volume": "1159500",
+                "change_percentage": ""
+            },
+            {
+                "price": "6625",
+                "que_num": "47",
+                "volume": "159100",
+                "change_percentage": ""
+            },
+            {
+                "price": "6650",
+                "que_num": "63",
+                "volume": "285400",
+                "change_percentage": ""
+            },
+            {
+                "price": "6675",
+                "que_num": "54",
+                "volume": "201000",
+                "change_percentage": ""
+            },
+            {
+                "price": "6700",
+                "que_num": "179",
+                "volume": "705700",
+                "change_percentage": ""
+            },
+            {
+                "price": "6725",
+                "que_num": "39",
+                "volume": "112900",
+                "change_percentage": ""
+            },
+            {
+                "price": "6750",
+                "que_num": "107",
+                "volume": "741700",
+                "change_percentage": ""
+            },
+            {
+                "price": "6775",
+                "que_num": "84",
+                "volume": "322600",
+                "change_percentage": ""
+            },
+            {
+                "price": "6800",
+                "que_num": "225",
+                "volume": "1253000",
+                "change_percentage": ""
+            },
+            {
+                "price": "6825",
+                "que_num": "62",
+                "volume": "285700",
+                "change_percentage": ""
+            },
+            {
+                "price": "6850",
+                "que_num": "138",
+                "volume": "1086000",
+                "change_percentage": ""
+            },
+            {
+                "price": "6875",
+                "que_num": "39",
+                "volume": "99200",
+                "change_percentage": ""
+            },
+            {
+                "price": "6900",
+                "que_num": "129",
+                "volume": "492200",
+                "change_percentage": ""
+            },
+            {
+                "price": "6925",
+                "que_num": "23",
+                "volume": "125400",
+                "change_percentage": ""
+            },
+            {
+                "price": "6950",
+                "que_num": "75",
+                "volume": "311500",
+                "change_percentage": ""
+            },
+            {
+                "price": "6975",
+                "que_num": "65",
+                "volume": "138400",
+                "change_percentage": ""
+            },
+            {
+                "price": "7000",
+                "que_num": "391",
+                "volume": "1855500",
+                "change_percentage": ""
+            },
+            {
+                "price": "7025",
+                "que_num": "31",
+                "volume": "106600",
+                "change_percentage": ""
+            },
+            {
+                "price": "7050",
+                "que_num": "46",
+                "volume": "263300",
+                "change_percentage": ""
+            },
+            {
+                "price": "7075",
+                "que_num": "28",
+                "volume": "61500",
+                "change_percentage": ""
+            },
+            {
+                "price": "7100",
+                "que_num": "92",
+                "volume": "564700",
+                "change_percentage": ""
+            },
+            {
+                "price": "7125",
+                "que_num": "115",
+                "volume": "865800",
+                "change_percentage": ""
+            }
+        ],
+        "open": 6050,
+        "percentage_change": 2.1,
+        "previous": 5950,
+        "status": "Active",
+        "symbol": "BBCA",
+        "symbol_2": "BBCA",
+        "symbol_3": "BBCA",
+        "tradable": true,
+        "unchanged": "1118",
+        "up": "265",
+        "value": 864127680000,
+        "volume": 143138800,
+        "corp_action": {
+            "active": true,
+            "icon": "https://assets.stockbit.com/images/corp_action_event_icon.svg",
+            "text": "Perusahaan Memiliki Corporate Action"
+        },
+        "notation": [],
+        "uma": false,
+        "has_foreign_bs": true,
+        "iepiev": {
+            "symbol": "",
+            "status": "STATUS_UNSPECIFIED",
+            "iep": {
+                "raw": 0,
+                "formatted": ""
+            },
+            "iev": {
+                "raw": 0,
+                "formatted": ""
+            },
+            "time_left_seconds": 0,
+            "best_bid_offer": {
+                "bid": {
+                    "price": {
+                        "raw": 6050,
+                        "formatted": "6,050"
+                    },
+                    "quantity": {
+                        "raw": 311,
+                        "formatted": "311"
+                    },
+                    "change_percentage": "1.68%"
+                },
+                "offer": {
+                    "price": {
+                        "raw": 6075,
+                        "formatted": "6,075"
+                    },
+                    "quantity": {
+                        "raw": 25004,
+                        "formatted": "25,004"
+                    },
+                    "change_percentage": "2.10%"
+                },
+                "time_left_seconds": 26139
+            },
+            "title": "",
+            "iep_changes": {
+                "price": {
+                    "raw": 0,
+                    "formatted": ""
+                },
+                "percentage": {
+                    "raw": 0,
+                    "formatted": ""
+                }
+            },
+            "ieval": null
+        },
+        "market_data": [
+            {
+                "label": "All Market",
+                "frequency": {
+                    "raw": "33979",
+                    "formatted": "34 K"
+                },
+                "volume": {
+                    "raw": "143138800",
+                    "formatted": "143 M"
+                },
+                "value": {
+                    "raw": "864127680000",
+                    "formatted": "864 B"
+                }
+            },
+            {
+                "label": "Regular",
+                "frequency": {
+                    "raw": "33979",
+                    "formatted": "34 K"
+                },
+                "volume": {
+                    "raw": "143138800",
+                    "formatted": "143 M"
+                },
+                "value": {
+                    "raw": "864127680000",
+                    "formatted": "864 B"
+                }
+            },
+            {
+                "label": "Nego",
+                "frequency": {
+                    "raw": "0",
+                    "formatted": "0"
+                },
+                "volume": {
+                    "raw": "0",
+                    "formatted": "0"
+                },
+                "value": {
+                    "raw": "0",
+                    "formatted": "0"
+                }
+            },
+            {
+                "label": "Cash",
+                "frequency": {
+                    "raw": "0",
+                    "formatted": "0"
+                },
+                "volume": {
+                    "raw": "0",
+                    "formatted": "0"
+                },
+                "value": {
+                    "raw": "0",
+                    "formatted": "0"
+                }
+            }
+        ],
+        "name": "Bank Central Asia Tbk.",
+        "icon_url": "https://assets.stockbit.com/logos/companies/BBCA.png",
+        "ara": {
+            "value": "7,275",
+            "visible": true
+        },
+        "arb": {
+            "value": "5,650",
+            "visible": true
+        },
+        "company_type": "Saham",
+        "total_bid_offer": {
+            "bid": {
+                "freq": "5,979",
+                "lot": "36,757,300",
+                "raw_lot": "36757300",
+                "raw_freq": "5979"
+            },
+            "offer": {
+                "freq": "12,374",
+                "lot": "91,023,100",
+                "raw_lot": "91023100",
+                "raw_freq": "12374"
+            },
+            "bid_percent": 28.8
+        },
+        "next_ara": {
+            "value": "7,275",
+            "visible": true
+        },
+        "next_arb": {
+            "value": "5,650",
+            "visible": true
+        },
+        "autoreject_time_left_in_sec": 0,
+        "auto_reject_estimation": [
+            {
+                "value": 574800,
+                "change_to_prev": {
+                    "value": 95800,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 568725,
+                    "percentage": 9361.73
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 479000,
+                "change_to_prev": {
+                    "value": 79825,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 472925,
+                    "percentage": 7784.77
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 399175,
+                "change_to_prev": {
+                    "value": 66525,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 393100,
+                    "percentage": 6470.78
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 332650,
+                "change_to_prev": {
+                    "value": 55425,
+                    "percentage": 19.99
+                },
+                "change_to_base": {
+                    "value": 326575,
+                    "percentage": 5375.72
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 277225,
+                "change_to_prev": {
+                    "value": 46200,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 271150,
+                    "percentage": 4463.37
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 231025,
+                "change_to_prev": {
+                    "value": 38500,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 224950,
+                    "percentage": 3702.88
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 192525,
+                "change_to_prev": {
+                    "value": 32075,
+                    "percentage": 19.99
+                },
+                "change_to_base": {
+                    "value": 186450,
+                    "percentage": 3069.14
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 160450,
+                "change_to_prev": {
+                    "value": 26725,
+                    "percentage": 19.99
+                },
+                "change_to_base": {
+                    "value": 154375,
+                    "percentage": 2541.15
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 133725,
+                "change_to_prev": {
+                    "value": 22275,
+                    "percentage": 19.99
+                },
+                "change_to_base": {
+                    "value": 127650,
+                    "percentage": 2101.23
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 111450,
+                "change_to_prev": {
+                    "value": 18575,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 105375,
+                    "percentage": 1734.57
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 92875,
+                "change_to_prev": {
+                    "value": 15475,
+                    "percentage": 19.99
+                },
+                "change_to_base": {
+                    "value": 86800,
+                    "percentage": 1428.81
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 77400,
+                "change_to_prev": {
+                    "value": 12900,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 71325,
+                    "percentage": 1174.07
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 64500,
+                "change_to_prev": {
+                    "value": 10750,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 58425,
+                    "percentage": 961.73
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 53750,
+                "change_to_prev": {
+                    "value": 8950,
+                    "percentage": 19.98
+                },
+                "change_to_base": {
+                    "value": 47675,
+                    "percentage": 784.77
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 44800,
+                "change_to_prev": {
+                    "value": 7450,
+                    "percentage": 19.95
+                },
+                "change_to_base": {
+                    "value": 38725,
+                    "percentage": 637.45
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 37350,
+                "change_to_prev": {
+                    "value": 6225,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 31275,
+                    "percentage": 514.81
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 31125,
+                "change_to_prev": {
+                    "value": 5175,
+                    "percentage": 19.94
+                },
+                "change_to_base": {
+                    "value": 25050,
+                    "percentage": 412.35
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 25950,
+                "change_to_prev": {
+                    "value": 4325,
+                    "percentage": 20
+                },
+                "change_to_base": {
+                    "value": 19875,
+                    "percentage": 327.16
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 21625,
+                "change_to_prev": {
+                    "value": 3600,
+                    "percentage": 19.97
+                },
+                "change_to_base": {
+                    "value": 15550,
+                    "percentage": 255.97
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 18025,
+                "change_to_prev": {
+                    "value": 3000,
+                    "percentage": 19.97
+                },
+                "change_to_base": {
+                    "value": 11950,
+                    "percentage": 196.71
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 15025,
+                "change_to_prev": {
+                    "value": 2500,
+                    "percentage": 19.96
+                },
+                "change_to_base": {
+                    "value": 8950,
+                    "percentage": 147.33
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 12525,
+                "change_to_prev": {
+                    "value": 2075,
+                    "percentage": 19.86
+                },
+                "change_to_base": {
+                    "value": 6450,
+                    "percentage": 106.17
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 10450,
+                "change_to_prev": {
+                    "value": 1725,
+                    "percentage": 19.77
+                },
+                "change_to_base": {
+                    "value": 4375,
+                    "percentage": 72.02
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 8725,
+                "change_to_prev": {
+                    "value": 1450,
+                    "percentage": 19.93
+                },
+                "change_to_base": {
+                    "value": 2650,
+                    "percentage": 43.62
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 7275,
+                "change_to_prev": {
+                    "value": 1200,
+                    "percentage": 19.75
+                },
+                "change_to_base": {
+                    "value": 1200,
+                    "percentage": 19.75
+                },
+                "type": "AUTO_REJECT_TYPE_POSITIVE"
+            },
+            {
+                "value": 6075,
+                "change_to_prev": {
+                    "value": 0,
+                    "percentage": 0
+                },
+                "change_to_base": {
+                    "value": 0,
+                    "percentage": 0
+                },
+                "type": "AUTO_REJECT_TYPE_BASE"
+            },
+            {
+                "value": 5650,
+                "change_to_prev": {
+                    "value": -425,
+                    "percentage": -7
+                },
+                "change_to_base": {
+                    "value": -425,
+                    "percentage": -7
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 5275,
+                "change_to_prev": {
+                    "value": -375,
+                    "percentage": -6.64
+                },
+                "change_to_base": {
+                    "value": -800,
+                    "percentage": -13.17
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 4910,
+                "change_to_prev": {
+                    "value": -365,
+                    "percentage": -6.92
+                },
+                "change_to_base": {
+                    "value": -1165,
+                    "percentage": -19.18
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 4570,
+                "change_to_prev": {
+                    "value": -340,
+                    "percentage": -6.92
+                },
+                "change_to_base": {
+                    "value": -1505,
+                    "percentage": -24.77
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 4260,
+                "change_to_prev": {
+                    "value": -310,
+                    "percentage": -6.78
+                },
+                "change_to_base": {
+                    "value": -1815,
+                    "percentage": -29.88
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 3970,
+                "change_to_prev": {
+                    "value": -290,
+                    "percentage": -6.81
+                },
+                "change_to_base": {
+                    "value": -2105,
+                    "percentage": -34.65
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 3700,
+                "change_to_prev": {
+                    "value": -270,
+                    "percentage": -6.8
+                },
+                "change_to_base": {
+                    "value": -2375,
+                    "percentage": -39.09
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 3450,
+                "change_to_prev": {
+                    "value": -250,
+                    "percentage": -6.76
+                },
+                "change_to_base": {
+                    "value": -2625,
+                    "percentage": -43.21
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 3210,
+                "change_to_prev": {
+                    "value": -240,
+                    "percentage": -6.96
+                },
+                "change_to_base": {
+                    "value": -2865,
+                    "percentage": -47.16
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 2990,
+                "change_to_prev": {
+                    "value": -220,
+                    "percentage": -6.85
+                },
+                "change_to_base": {
+                    "value": -3085,
+                    "percentage": -50.78
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 2790,
+                "change_to_prev": {
+                    "value": -200,
+                    "percentage": -6.69
+                },
+                "change_to_base": {
+                    "value": -3285,
+                    "percentage": -54.07
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 2600,
+                "change_to_prev": {
+                    "value": -190,
+                    "percentage": -6.81
+                },
+                "change_to_base": {
+                    "value": -3475,
+                    "percentage": -57.2
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 2420,
+                "change_to_prev": {
+                    "value": -180,
+                    "percentage": -6.92
+                },
+                "change_to_base": {
+                    "value": -3655,
+                    "percentage": -60.16
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 2260,
+                "change_to_prev": {
+                    "value": -160,
+                    "percentage": -6.61
+                },
+                "change_to_base": {
+                    "value": -3815,
+                    "percentage": -62.8
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 2110,
+                "change_to_prev": {
+                    "value": -150,
+                    "percentage": -6.64
+                },
+                "change_to_base": {
+                    "value": -3965,
+                    "percentage": -65.27
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1965,
+                "change_to_prev": {
+                    "value": -145,
+                    "percentage": -6.87
+                },
+                "change_to_base": {
+                    "value": -4110,
+                    "percentage": -67.65
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1830,
+                "change_to_prev": {
+                    "value": -135,
+                    "percentage": -6.87
+                },
+                "change_to_base": {
+                    "value": -4245,
+                    "percentage": -69.88
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1705,
+                "change_to_prev": {
+                    "value": -125,
+                    "percentage": -6.83
+                },
+                "change_to_base": {
+                    "value": -4370,
+                    "percentage": -71.93
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1590,
+                "change_to_prev": {
+                    "value": -115,
+                    "percentage": -6.74
+                },
+                "change_to_base": {
+                    "value": -4485,
+                    "percentage": -73.83
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1480,
+                "change_to_prev": {
+                    "value": -110,
+                    "percentage": -6.92
+                },
+                "change_to_base": {
+                    "value": -4595,
+                    "percentage": -75.64
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1380,
+                "change_to_prev": {
+                    "value": -100,
+                    "percentage": -6.76
+                },
+                "change_to_base": {
+                    "value": -4695,
+                    "percentage": -77.28
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1285,
+                "change_to_prev": {
+                    "value": -95,
+                    "percentage": -6.88
+                },
+                "change_to_base": {
+                    "value": -4790,
+                    "percentage": -78.85
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1200,
+                "change_to_prev": {
+                    "value": -85,
+                    "percentage": -6.61
+                },
+                "change_to_base": {
+                    "value": -4875,
+                    "percentage": -80.25
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1120,
+                "change_to_prev": {
+                    "value": -80,
+                    "percentage": -6.67
+                },
+                "change_to_base": {
+                    "value": -4955,
+                    "percentage": -81.56
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            },
+            {
+                "value": 1045,
+                "change_to_prev": {
+                    "value": -75,
+                    "percentage": -6.7
+                },
+                "change_to_base": {
+                    "value": -5030,
+                    "percentage": -82.8
+                },
+                "type": "AUTO_REJECT_TYPE_NEGATIVE"
+            }
+        ],
+        "orderbook_active_feature_mobile": "ORDER_BOOK_FEATURE_FOREIGN_BS"
+    },
+    "message": "Successfully get company orderbook"
+}

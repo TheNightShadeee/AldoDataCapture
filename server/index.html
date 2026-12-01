@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stockbit Data Capture Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 24px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; margin-bottom: 16px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+    .card { background: #fff; padding: 16px 20px; border-radius: 8px; border: 1px solid #e2e8f0; }
+    .card .label { font-size: 0.85rem; color: #64748b; }
+    .card .value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; }
+    .panel { background: #fff; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; margin-bottom: 24px; }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 12px; }
+    input[type="text"] { padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; width: 240px; }
+    button { padding: 8px 14px; background: #0f172a; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #334155; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e2e8f0; }
+    th { background: #f1f5f9; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="toolbar">
+      <h1>Stockbit Data Capture Monitor</h1>
+      <div style="display: flex; gap: 8px; align-items: center;">
+    <button id="toggleBtn" onclick="toggleAutoRefresh()" style="background: #16a34a;">Live: ON (5s)</button>
+    <button onclick="loadData()">Refresh Manual</button>
+  </div>
+</div>
+
+    <div class="cards">
+      <div class="card"><div class="label">Total Record di PostgreSQL</div><div class="value" id="totalRows">-</div></div>
+      <div class="card"><div class="label">Total Ticker Unik</div><div class="value" id="uniqueTickers">-</div></div>
+      <div class="card"><div class="label">Capture Terakhir</div><div class="value" id="lastUpdate" style="font-size: 1rem;">-</div></div>
+    </div>
+
+    <div class="panel">
+      <h2 style="font-size: 1.1rem; margin-top: 0;">Top 20 Harga Saham Tertinggi (Hasil Capture)</h2>
+      <canvas id="stockChart" height="100"></canvas>
+    </div>
+
+    <div class="panel">
+      <div class="toolbar">
+        <h2 style="font-size: 1.1rem; margin: 0;">Database Capture Stockbit</h2>
+        <input type="text" id="searchInput" placeholder="Cari ticker (mis. BBCA)..." oninput="renderTable()" />
+      </div>
+      <table>
+        <thead>
+          <tr><th>No</th><th>Kode Ticker</th><th>Harga (Rp)</th><th>Waktu Capture</th></tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    let allStocks = [];
+    let chartInstance = null;
+
+    async function loadData() {
+      const [sumRes, stockRes] = await Promise.all([
+        fetch('/api/summary'),
+        fetch('/api/saham')
+      ]);
+      const summary = await sumRes.json();
+      allStocks = (await stockRes.json()) || [];
+
+      document.getElementById('totalRows').textContent = summary.total_rows ?? 0;
+      document.getElementById('uniqueTickers').textContent = summary.unique_tickers ?? 0;
+      document.getElementById('lastUpdate').textContent = summary.last_update
+        ? new Date(summary.last_update).toLocaleString('id-ID')
+        : '-';
+
+      renderChart();
+      renderTable();
+    }
+
+    function renderChart() {
+      const top20 = [...allStocks].sort((a, b) => b.harga - a.harga).slice(0, 20);
+      const ctx = document.getElementById('stockChart').getContext('2d');
+
+      if (chartInstance) chartInstance.destroy();
+      chartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: top20.map(s => s.kode),
+          datasets: [{
+            label: 'Harga (Rp)',
+            data: top20.map(s => s.harga),
+            backgroundColor: '#2563eb',
+            borderRadius: 4
+          }]
+        },
+        options: { responsive: true, scales: { y: { beginAtZero: true } } }
+      });
+    }
+
+    function renderTable() {
+      const q = document.getElementById('searchInput').value.trim().toUpperCase();
+      const filtered = allStocks.filter(s => s.kode.includes(q));
+      const tbody = document.getElementById('tableBody');
+
+      tbody.innerHTML = filtered.map((s, i) => `
+        <tr>
+          <td>${i + 1}</td>
+          <td><strong>${s.kode}</strong></td>
+          <td>Rp ${Number(s.harga).toLocaleString('id-ID')}</td>
+          <td>${new Date(s.waktu).toLocaleString('id-ID')}</td>
+        </tr>
+      `).join('');
+    }
+
+    let autoRefresh = true;
+let timer = setInterval(loadData, 5000);
+
+function toggleAutoRefresh() {
+  const btn = document.getElementById('toggleBtn');
+  autoRefresh = !autoRefresh;
+  if (autoRefresh) {
+    timer = setInterval(loadData, 5000);
+    btn.textContent = 'Live: ON (5s)';
+    btn.style.background = '#16a34a';
+  } else {
+    clearInterval(timer);
+    btn.textContent = 'Live: PAUSED';
+    btn.style.background = '#64748b';
+  }
+}
+
+loadData();
+  </script>
+</body>
+</html>
